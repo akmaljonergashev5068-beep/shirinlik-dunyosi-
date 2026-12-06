@@ -1,0 +1,8 @@
+{
+  "appId": "uz.shirinlikdunyosi.app",
+  "appName": "Shirinlik Dunyosi",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  }
+}
